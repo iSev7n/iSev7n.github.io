@@ -26,5 +26,17 @@
         "BE:5F:DE:06:75:4D:5E:AD:D8:38:F1:44:DF:9C:CE:8D:DE:A7:52:1C:96:17:1A:B4:79:35:89:C4:9A:CA:2E:63"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.nightlamp.bible",
+      "sha256_cert_fingerprints": [
+        "0C:5E:3C:4B:F4:1F:A9:A2:F1:31:64:1D:0F:73:82:62:00:7D:CD:16:03:34:E9:14:10:09:58:20:E7:76:2C:C1"
+      ]
+    }
   }
 ]
